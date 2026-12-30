@@ -1,9 +1,9 @@
 {
-  "exercises_version": 3,
-  "exercises_hash": "6b664cd6fa45f1426fd68b5d069db29a38cfcf407a89e574142b33eac5ed06a6",
-  "wods_version": 9,
-  "wods_hash": "74ad26a875ccc2f2ac9032e618f70ad09d14bfb9e6b877d422401eb3ad10c357",
+  "exercises_version": 4,
+  "exercises_hash": "4fd04db9ab4cda04d48ea168058351e7367061fc0f25a648de95a416e5ea48bb",
+  "wods_version": 10,
+  "wods_hash": "5ad0266e6944a5b53f3abf52583dab33e3b33b6f056811278f79cc5ea1b6fbf2",
   "team_wods_version": 6,
   "team_wods_hash": "04b8f89275555336074d0206fdc4e58ce7afa76ac58f82462f333269d3092098",
-  "updated_at": "2026-12-23T08:49:36.677252+00:00"
+  "updated_at": "2026-12-30T09:47:42.460989+00:00"
 }
